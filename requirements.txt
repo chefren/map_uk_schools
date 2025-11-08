@@ -1,0 +1,6 @@
+pandas==2.3.3
+boto3
+tqdm==4.67.1
+folium==0.20.0
+scikit-learn==1.7.2
+numpy==2.3.4
